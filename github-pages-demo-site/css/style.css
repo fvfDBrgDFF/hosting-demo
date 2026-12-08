@@ -1,0 +1,31 @@
+body {
+    font-family: system-ui, Arial, sans-serif;
+    margin: 0;
+    color: #1a1a1a;
+    background: #f7f7f7;
+}
+
+header {
+    background: #12395c;
+    color: #fff;
+    padding: 1rem 1.5rem;
+}
+
+nav a {
+    color: #fff;
+    margin-right: 1rem;
+}
+
+main {
+    padding: 1.5rem;
+    max-width: 60ch;
+}
+
+footer {
+    padding: 1rem 1.5rem;
+    color: #555;
+}
+
+a:focus {
+    outline: 3px solid #ffbf47;
+}
